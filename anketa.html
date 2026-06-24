@@ -1,0 +1,54 @@
+<html>
+  <head>
+    <title>Анкета</title>
+  </head>
+  <body>
+    <font color="blue" size="4pt">
+      <form>
+        <!-- 1. Имя и e-mail с отступами -->
+        Пожалуйста, введите ваше имя:<br> 
+
+        <input type="text" name="name" size="30"><br><br><br> 
+
+        
+        Ваш e-mail:<br> 
+
+        <input type="text" name="email" size="30"><br><br><br> 
+
+        <!-- 2. Группа пользователей -->
+        Укажите, к какой группе пользователей вы себя относите:<br> 
+
+        <input type="radio" name="group" value="schoolboy"> Учащийся 
+
+        <input type="radio" name="group" value="student"> Студент 
+
+        <input type="radio" name="group" value="working professional"> Работающий специалист<br><br><br> 
+
+        <!-- 3. Сервисы Интернета -->
+        Какие из сервисов Интернета вы используете наиболее часто:<br> 
+
+        <input type="checkbox" name="service" value="www"> WWW 
+
+        <input type="checkbox" name="service" value="email"> E-mail 
+
+        <input type="checkbox" name="service" value="ftp"> FTP<br><br><br> 
+
+        <!-- 4. Выбор браузера -->
+        Какой браузер вы предпочитаете: 
+
+        <select name="browser">
+          <option selected>Internet Explorer</option>
+          <option>Google Chrome</option>
+          <option>Mozilla Firefox</option>
+          <option>Opera</option>
+        </select><br><br><br> 
+
+        <!-- 5. Текстовое поле для комментариев -->
+        Какую еще информацию вы хотели бы видеть на нашем сайте?<br> 
+
+        <textarea name="resume" rows="5" cols="40"></textarea> 
+
+      </form>
+    </font>
+  </body>
+</html>
